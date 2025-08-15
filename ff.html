@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AnataSMM — Solusi Sosial Marketing</title>
+  <meta name="description" content="NataSMM adalah perusahaan solusi teknologi yang membantu bisnis bertumbuh melalui strategi digital, pengembangan sistem, dan konsultasi." />
+  <meta name="theme-color" content="#0f172a" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="NattSMM — Solusi Teknologi Perusahaan" />
+  <meta property="og:description" content="Website perusahaan profesional dan elegan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://contoh-domain.com" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=NATTASMM" />  <!-- Fonts (optional, bisa dihapus jika ingin full offline) -->  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">  <style>
+    :root{
+      --bg:#0b1220;           /* dasar gelap elegan */
+      --bg-soft:#0f172a;      /* lapisan kartu/nav */
+      --text:#e5e7eb;         /* teks utama */
+      --muted:#94a3b8;        /* teks sekunder */
+      --brand:#3b82f6;        /* aksen biru elegan */
+      --brand-2:#60a5fa;      /* aksen gradasi */
+      --line:#1f2937;         /* garis halus */
+      --success:#22c55e;
+      --warn:#f59e0b;
+      --error:#ef4444;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,var(--bg),#0a0f1a);color:var(--text);font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Helvetica,Arial,'Apple Color Emoji','Segoe UI Emoji';scroll-behavior:smooth}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1200px,90%);margin-inline:auto}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.2rem;border:1px solid transparent;border-radius:calc(var(--radius) - 6px);background:linear-gradient(135deg,var(--brand),var(--brand-2));color:white;font-weight:600;box-shadow:var(--shadow);transition:.25s}
+    .btn:hover{transform:translateY(-2px);filter:saturate(1.1)}
+    .btn-outline{background:transparent;border-color:#334155;color:var(--text)}
+    .btn-outline:hover{border-color:var(--brand);color:white;box-shadow:0 0 0 3px rgba(59,130,246,.25)}
+
+    /* NAV */
+    .nav{position:sticky;top:0;z-index:50;background:rgba(15,23,42,.7);backdrop-filter: blur(12px);border-bottom:1px solid #182233}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
+    .brand{display:flex;align-items:center;gap:.75rem;font-weight:800;letter-spacing:.3px}
+    .brand-mark{width:34px;height:34px;border-radius:10px;background: radial-gradient(120% 120% at 20% 20%, var(--brand-2), var(--brand));display:grid;place-items:center;box-shadow:0 8px 24px rgba(59,130,246,.35)}
+    .brand-mark svg{width:18px;height:18px;fill:white;opacity:.95}
+    .nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0}
+    .nav a{color:var(--muted);font-weight:500}
+    .nav a:hover{color:var(--text)}
+    .hamburger{display:none;border:1px solid #203047;background:#12203a;border-radius:12px;padding:.5rem}
+
+    /* HERO */
+    .hero{position:relative;overflow:hidden}
+    .hero .inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:5rem 0}
+    .hero h1{font-size:clamp(2rem,3.4vw,3.6rem);line-height:1.1;margin:.25rem 0 1rem}
+    .tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.9rem;color:var(--muted);padding:.4rem .7rem;border:1px solid #203047;border-radius:999px}
+    .tag .dot{width:8px;height:8px;border-radius:999px;background:var(--success);box-shadow:0 0 0 4px rgba(34,197,94,.15)}
+    .hero p{color:#cbd5e1;max-width:60ch}
+    .hero-card{background:linear-gradient(180deg,#0d1629,#0a1324);border:1px solid #1b2a46;border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+    .hero-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}
+    .kpi{border:1px dashed #213250;border-radius:14px;padding:1rem}
+    .kpi h3{margin:0;font-size:1.6rem}
+    .kpi p{margin:.2rem 0 0;color:var(--muted)}
+
+    .glow{position:absolute;inset:auto -10% -30% -10%;height:380px;background:radial-gradient(50% 60% at 50% 50%, rgba(59,130,246,.35), transparent 60%);filter:blur(40px);opacity:.55;pointer-events:none}
+
+    /* SECTION */
+    section{padding:4rem 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:2rem;gap:1rem}
+    .section-head h2{margin:0;font-size:clamp(1.4rem,2.2vw,2.2rem)}
+    .section-head p{color:var(--muted);max-width:60ch}
+
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+    .card{background:linear-gradient(180deg,#0d1629,#0a1324);border:1px solid #1b2a46;border-radius:var(--radius);padding:1.2rem;transition:.25s}
+    .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .card h3{margin:.2rem 0 .6rem}
+    .card p{color:var(--muted)}
+
+    /* Timeline */
+    .timeline{display:grid;grid-template-columns:1fr;gap:1rem}
+    .step{display:grid;grid-template-columns:40px 1fr;gap:1rem;align-items:start}
+    .step .dot{width:14px;height:14px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand-2));margin-top:.35rem;box-shadow:0 0 0 6px rgba(59,130,246,.15)}
+    .step h4{margin:0}
+    .step p{margin:.35rem 0 0;color:var(--muted)}
+
+    /* Testimonial */
+    .testi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+    .quote{border:1px solid #1b2a46;border-radius:var(--radius);padding:1.2rem;background:linear-gradient(180deg,#0d1629,#0a1324)}
+    .quote p{margin:0 0 .8rem}
+    .author{display:flex;align-items:center;gap:.8rem;color:var(--muted)}
+    .avatar{width:36px;height:36px;border-radius:999px;background:#16243f}
+
+    /* Contact */
+    form{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    input,textarea{width:100%;padding:.9rem;border-radius:14px;border:1px solid #1b2a46;background:#0c1527;color:var(--text)}
+    textarea{min-height:140px;grid-column:1/-1}
+
+    .footer{padding:2.2rem 0;border-top:1px solid var(--line);color:var(--muted)}
+    .footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.2rem}
+    .small{font-size:.9rem;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero .inner{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .testi{grid-template-columns:1fr}
+      .footer .cols{grid-template-columns:1fr}
+      form{grid-template-columns:1fr}
+      .nav ul{display:none;position:absolute;right:5%;top:62px;background:#0f1b33;border:1px solid #1b2a46;border-radius:14px;padding:1rem;flex-direction:column;gap:.8rem;width:min(280px,90vw);box-shadow:var(--shadow)}
+      .hamburger{display:inline-flex}
+    }
+  </style></head>
+<body>
+  <!-- NAVIGATION -->
+  <nav class="nav">
+    <div class="container wrap">
+      <a href="#home" class="brand" aria-label="NattaSmm">
+        <span class="brand-mark" aria-hidden="true">
+          <!-- Simple logomark -->
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.5 7.5L23 10l-5.5 4.6L19 22l-7-4-7 4 1.5-7.4L1 10l7.5-.5L12 2z"/></svg>
+        </span>
+        <span>Natta Sosial Marketing</span>
+      </a>
+      <ul id="menu">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#proses">Proses</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#kontak" class="btn btn-outline">Hubungi Kami</a></li>
+      </ul>
+      <button class="hamburger" id="menuBtn" aria-label="Buka menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="#8aa1c1" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </nav>  <!-- HERO -->  <header class="hero" id="home">
+    <div class="container inner">
+      <div>
+        <span class="tag"><span class="dot"></span> Dipercaya Oleh Banyak Pengguna</span>
+        <h1>Ciptakan Engagement Sosial Media Di<span style="background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent"> Natta SMM</span></h1>
+        <p>Kami membantu segala kebutuhan sosial media mu dengan garansi dan harga yang murah serta layanan profesional.</p>
+        <div style="margin-top:1.2rem;display:flex;gap:.8rem;flex-wrap:wrap">
+          <a href="#kontak" class="btn">Order Here!</a>
+          <a href="#layanan" class="btn btn-outline">Lihat Layanan Kami</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-card">
+          <div class="hero-grid">
+            <div class="kpi">
+              <h3>14762+</h3>
+              <p>Pesanan selesai</p>
+            </div>
+            <div class="kpi">
+              <h3>96%</h3>
+              <p>Kepuasan Pengguna</p>
+            </div>
+            <div class="kpi">
+              <h3>375</h3>
+              <p>Layanan Aktif 🔥</p>
+            </div>
+            <div class="kpi">
+              <h3>84/120</h3>
+              <p>Dukungan aktif</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="glow" aria-hidden="true"></div>
+  </header>  <!-- TENTANG -->  <section id="tentang">
+    <div class="container">
+      <div class="section-head">
+        <h2>Tentang Layanan Kami</h2>
+        <p>Kami adalah penyedia layanan SMM PANEL Nomer 1 di indonesia denga layanan yang cukup lengkap dan dukungan yang selalu aktif serta di rekomendasi kan oleh banyak user di luar sana yang telah order di kami🔥</div>
+      <div class="cards">
+        <article class="card">
+          <h3>Hal Utama</h3>
+          <p>Menjaga kepuasan pelanggan dan mem-prioritas kan pelayanan yang layak serta cepat.</p>
+        </article>
+        <article class="card">
+          <h3>Hal Kedua</h3>
+          <p>Human-centered, data-driven, security-first. Kami membangun solusi yang digunakan dan dipercaya.</p>
+        </article>
+        <article class="card">
+          <h3>Inti layanan ini di ciptakan🔥</h3>
+          <p>Inti Layanan Dan SMM ini ada karna satu hal yaitu kami ingin membantu para kreator yang awal atau yang baru memulai untuk menaikan engagement sosmed nya.</p>
+        </article>
+      </div>
+    </div>
+  </section>  <!-- LAYANAN -->  <section id="layanan">
+    <div class="container">
+      <div class="section-head">
+        <h2>Pengentian Soal Engagement Sosial Media</h2>
+        <p>Engagement adalah dianatara nya terjadi antara akun media sosial dengan audiensnya—bisa berupa like, komentar, share, save, klik link, mention, atau bahkan reaksi emotikon..</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Ke unggulan Membeli Layanan SMM</h3>
+          <p>Membantu akun terlihat lebih populer karena jumlah followers, like, atau views yang banyak Meningkat kan engagment sosial media dengan cepat dan instan serta meningkat kan popularitas</p>
+      </div>
+    </div>
+  </section>  <!-- PROSES KERJA / TIMELINE -->  <section id="proses">
+    <div class="container">
+      <div class="section-head">
+        <h2>Proses Pelayanan</h2>
+        <p>Proses Cepat Perkiraan 5 - 15 menit masuk instan no dropser! </p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>1. Penjelasan Cara Order NattaSMM</h4>
+            <p>Bila Mana Kalian Mau Order Kalian Bisa Pesan Di WhatsApp Atau Di Tiktok Kita Hubungi Admin Lalu Admin Akan Mengirimkan List Jika Sudah Kalian Pilih Kalian Kirim Link Lalu Pay Maka Kami Proses .</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>2. Kecepatan Masuk Pesanan</h4>
+            <p>Setelah Kalian Order Pesanan Akan Langsung Masuk Bila Tidak Terjadi Delay Selama 15 - 5 menit</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>3. Bergaransi Dan Jaminan No Drop</h4>
+            <p>Bila Mana Pesanan Kalin Drop [Kurang Dari Orderan Yang Kalian Order] Maka Akan Kami Ganti Serta Jaminan Uang Kembali Bila Mana Terjadi Drop Lagi</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>4. Rules Wajib Di pahami</h4>
+            <p>Jangan Komplain Bila Mana Orderan Kalian Belum masuk 24 Jam Dari Jam Order</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- TESTIMONI -->  <section id="testimoni">
+    <div class="container">
+      <div class="section-head">
+        <h2>Feed Back User NattaSMM</h2>
+        <p>Beberapa tanggapan dari User Pengguna NataSMM</p>
+      </div>
+      <div class="testi">
+        <div class="quote">
+          <p>“Pengerjaan enak gaperlu was" akun down,jaminan bonus 50% huhuhu NataSMM Best For Sosmed.”</p>
+          <div class="author">
+            <div class="avatar"></div>
+            <div>DemonalGuzz-member, Finovate</div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“Kecepatan dan kualitasnya konsisten dari awal sampe sekarang sudah mempunyai nama ”</p>
+          <div class="author">
+            <div class="avatar"></div>
+            <div>Andi P - guzber, RetailX</div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“Admin Gercep Selalu Fast Respon Dan Selalu memprioritaskan member dan pengguna...best nataasmm.”</p>
+          <div class="author">
+            <div class="avatar"></div>
+            <div>Nadia M — PM, Healthware</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- CTA -->  <section>
+    <div class="container" style="text-align:center">
+      <h2>Tiktok WhatsApp Telegram Facebook</h2>
+      <p class="small">Hubungi kami untuk order.</p>
+      <div style="margin-top:1rem"><a href="#kontak" class="btn">Hubungi Natta SMM</a></div>
+    </div>
+  </section>  <!-- KONTAK -->  <section id="kontak">
+    <div class="container">
+      <div class="section-head">
+        <h2>Kontak</h2>
+        <p>Kami biasanya merespons dalam 1×24 jam.</p>
+      </div>
+      <!-- Form siap Netlify: tinggal deploy di Netlify agar berfungsi -->
+      <form name="kontak" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="kontak" />
+        <div>
+          <label class="small" for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required>
+        </div>
+        <div>
+          <label class="small" for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="email bila mau order luar negri" required>
+        </div>
+        <div>
+          <label class="small" for="perusahaan">Jenis Order </label>
+          <input id="perusahaan" name="perusahaan" type="text" placeholder="Tiktok? Instagram? DLL">
+        </div>
+        <div>
+          <label class="small" for="telepon">Telepon</label>
+          <input id="telepon" name="telepon" type="tel" placeholder="08xxxxxxxxxx">
+        </div>
+        <div>
+          <label class="small" for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" placeholder="Ceritakan kebutuhan Anda"></textarea>
+        </div>
+        <div>
+          <button class="btn" type="submit">Kirim Pesan</button>
+        </div>
+      </form>
+    </div>
+  </section>  <!-- FOOTER -->  <footer class="footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <div class="brand" style="margin-bottom:.6rem">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.5 7.5L23 10l-5.5 4.6L19 22l-7-4-7 4 1.5-7.4L1 10l7.5-.5L12 2z"/></svg>
+            </span>
+            <span>NATTA SMM</span>
+          </div>
+          <p class="small">© <span id="year"></span> Natta SMM. Semua hak cipta.
+            <br>Jawa Barat - Bandung - Soreang jln lingkar baru ciputih ( 49011 ) </p>
+        </div>
+        <div>
+          <div class="small" style="color:#9fb3ce;margin-bottom:.5rem">Navigasi</div>
+          <div class="small"><a href="#tentang">Tentang</a></div>
+          <div class="small"><a href="#layanan">Layanan</a></div>
+          <div class="small"><a href="#proses">Proses</a></div>
+          <div class="small"><a href="#testimoni">Testimoni</a></div>
+        </div>
+        <div>
+          <div class="small" style="color:#9fb3ce;margin-bottom:.5rem">Kontak</div>
+          <div class="small">help @NattaSmm.co.id</div>
+          <div class="small">+62 83894928824 <NATA< </div>
+        </div>
+      </div>
+    </div>
+  </footer>  <script>
+    // Tahun otomatis di footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('menu');
+    btn?.addEventListener('click', ()=>{
+      const isOpen = getComputedStyle(menu).display !== 'none';
+      if(isOpen){
+        menu.style.display = 'none';
+      }else{
+        menu.style.display = 'flex';
+      }
+    });
+
+    // Tutup menu saat klik link (mobile)
+    menu?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+      if(window.innerWidth <= 900){ menu.style.display='none'; }
+    }));
+  </script></body>
+</html>
